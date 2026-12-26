@@ -44,6 +44,7 @@ function show(id) {
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-go]');
   if (!b) return;
+  if (b.classList.contains('envelope')) { loadSong(); audio?.play().catch(() => {}); }
   history.pushState({ s: b.dataset.go }, '');
   show(b.dataset.go);
 });
