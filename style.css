@@ -158,3 +158,6 @@ img{display:block;max-width:100%}
 .again{position:absolute;left:0;right:0;bottom:max(12px,env(safe-area-inset-bottom));width:max-content;font-size:.95rem;--d:6s}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}}
+/* song thumbnail */
+#video{background:url(assets/images/thumb.jpg) center/cover}
+#video .fallback{display:none}
