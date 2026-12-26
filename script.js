@@ -2,7 +2,7 @@
    By default the official lyric video is embedded from YouTube.
    To use your own legally obtained file instead, put it in assets/audio/
    and set SONG_FILE = 'assets/audio/wewe.mp3'                          */
-const SONG_FILE = '';
+const SONG_FILE = 'assets/audio/wewe.mp3';
 const YOUTUBE_ID = 'aKBR5GsPaUU';
 
 const $ = s => document.querySelector(s);
